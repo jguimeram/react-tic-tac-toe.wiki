@@ -4,7 +4,7 @@ Basic structure of the files. The squares components get a prop called 'value' t
 ```javascript
   <Square value={1}/>
 ```
-#Second iteration
+# Second iteration
 
 ```javascript
 function Board() {
