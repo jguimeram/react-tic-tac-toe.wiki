@@ -6,6 +6,8 @@ Basic structure of the files. The squares components get a prop called 'value' t
 ```
 # Second iteration
 
+Even though setSquares receives nextSquares as parameter, the actual array is squares since is the one that is defined at the beginning.
+
 ```javascript
 function Board() {
     const [squares, setSquares] = useState(Array(9).fill(null))
